@@ -1,9 +1,8 @@
 cask "papyrus" do
-  # Replace both placeholders after publishing the first release.
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.0.1"
+  sha256 "46c9be22f2b90834114a56b9e59441cd02486cdd153f955a7dfd768911ed137e"
 
-  url "https://github.com/yassinmziya/homebrew-tap/releases/download/papyrus-v#{version}/papyrus-#{version}.zip"
+  url "https://github.com/yassinmziya/homebrew-tap/releases/download/papyrus-v#{version}/papyrus.zip"
   name "Papyrus"
   desc "Markdown-native note app"
   homepage "https://github.com/yassinmziya/homebrew-tap"
